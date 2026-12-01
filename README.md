@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Onde publicar meu drama de IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-drama-ia-onde-publicar/guia/)
+[![Onde publicar meu drama de IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-drama-ia-onde-publicar/guia/index.html)
 
 📖 Guia de uso: **https://linnoff88-dev.github.io/arckhe-drama-ia-onde-publicar/guia/**
 
