@@ -1,47 +1,40 @@
-# ê°Å¸Å½Â¬ Onde publicar meu drama de IA
+# 🎬 Onde publicar meu drama de IA
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
+[![Onde publicar meu drama de IA](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-drama-ia-onde-publicar/guia/)
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+📖 Guia de uso: **https://linnoff88-dev.github.io/arckhe-drama-ia-onde-publicar/guia/**
 
-[![Onde publicar meu drama de IA](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/
+Você fez (ou vai fazer) uma série de drama com IA e não sabe a quem mostrar nem quem paga. Este kit tira o chute: você diz sua rota, ele lista as 26 portas que conhecemos com a fonte oficial de cada uma, põe as abertas na frente, avisa as que já fecharam e escreve o e-mail de pitch.
 
-ê°Å¸ââ Guia de uso: **https://linnoff88-dev.github.io/
+## O que é
+Uma lista conferida (19/11/2026) de 26 plataformas e programas, com link da página oficial e data, mais uma ferramenta de linha de comando e uma skill para o Claude Code. Serve a quem cria dramas verticais com IA. Resolve "para onde mando" e "o que escrevo". Precisa só de Python 3.
 
-VocêÂª fez (ou vai fazer) uma sêÂ©rie de drama com IA e nêÂ£o sabe a quem mostrar nem quem paga. Este kit tira o chute: vocêÂª diz sua rota, ele lista as 26 portas que conhecemos com a fonte oficial de cada uma, pêÂµe as abertas na frente, avisa as que jêÂ¡ fecharam e escreve o e-mail de pitch.
-
-## O que êÂ©
-Uma lista conferida (19/11/2026) de 26 plataformas e programas, com link da pêÂ¡gina oficial e data, mais uma ferramenta de linha de comando e uma skill para o Claude Code. Serve a quem cria dramas verticais com IA. Resolve "para onde mando" e "o que escrevo". Precisa sêÂ³ de Python 3.
-
-## InstalaêÂ§êÂ£o têÂ©cnica
+## Instalação técnica
 ```bash
-git clone https://github.com/linnoff88-dev/drama-ia-onde-publicar && cd drama-ia-onde-publicar
+git clone https://github.com/linnoff88-dev/arckhe-drama-ia-onde-publicar && cd drama-ia-onde-publicar
 python3 -m drama rotas
 python3 -m drama escolher --rota criador
 python3 -m drama vencidos
 python3 -m drama pitch --titulo "..." --historia "..." --episodios 30 --duracao "90 s" --idioma English --amostra "<link privado>" --canal "<seu canal>" --ferramentas "<ferramentas de IA>"
 python3 -m unittest discover -s testes   # 10 testes: 26 linhas, fonte em toda linha, ordem, prazos, pitch
 ```
-Os textos completos (o que cada uma paga, a pegadinha, e o checklist de pitch) estêÂ£o em `docs/` e em `drama escolher --detalhe`.
+Os textos completos (o que cada uma paga, a pegadinha, e o checklist de pitch) estão em `docs/` e em `drama escolher --detalhe`.
 Skill: copie `skill/onde-publicar-meu-drama` para `~/.claude/skills/`.
 
-## O processo, do inêÂ­cio ao fim
-1. ê°Å¸Â§Â  VocêÂª diz a rota (`drama rotas`).
-2. ê¢Å¡â¢ê¯Â¸Â `drama escolher --rota X` lista, abertas primeiro, encerradas por êÂºltimo.
-3. ê°Å¸Â§Â  VocêÂª abre a fonte de cada uma e confere paêÂ­s, conta, duraêÂ§êÂ£o, direitos.
-4. ê¢Å¡â¢ê¯Â¸Â `drama pitch ê¢â¬Â¦` escreve o e-mail.
-5. ê°Å¸Â§Â  VocêÂª envia (o kit nunca envia) e guarda a cêÂ³pia com a data.
+## O processo, do início ao fim
+1. 🧠 Você diz a rota (`drama rotas`).
+2. ⚙️ `drama escolher --rota X` lista, abertas primeiro, encerradas por último.
+3. 🧠 Você abre a fonte de cada uma e confere país, conta, duração, direitos.
+4. ⚙️ `drama pitch …` escreve o e-mail.
+5. 🧠 Você envia (o kit nunca envia) e guarda a cópia com a data.
 
 ## Limites
-Os valores "atêÂ© US$ X" sêÂ£o o teto, nêÂ£o o comum. Algumas linhas vêÂªm sêÂ³ de notêÂ­cia e dizem isso. Nada aqui êÂ© promessa de ganho.
+Os valores "até US$ X" são o teto, não o comum. Algumas linhas vêm só de notícia e dizem isso. Nada aqui é promessa de ganho.
 
----
+## Lista, casos reais e exemplo
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- A lista das 26 plataformas, uma a uma, está no guia (seção "A lista") e em `docs/1-platform-map.md`.
+- "Casos reais": dois criadores com resultados opostos e o caso da personagem de IA que não recebeu.
+- `exemplos/episodio-exemplo.mp4`: mini-episódio vertical de 24 s feito com o Kling 4.0 Flash (3 cenas), para mostrar o formato. A marca do Kling fica de propósito.
